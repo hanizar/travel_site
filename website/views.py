@@ -1,7 +1,7 @@
 from django.shortcuts import render
 from django.http import HttpResponse, JsonResponse, HttpResponseRedirect
 from website.models import Contact
-from testSite.forms import NameForm, ContactForm, NewsLetterForm
+# from testSite.forms import NameForm, ContactForm, NewsLetterForm
 
 def index_view(request):
     # return HttpResponse('<h1> Home Page<h1>')
@@ -27,11 +27,11 @@ def contact_view(request):
 # def test_view(request):
 #     return HttpResponse('website/test.html', {'name':'hani', 'family':'zar'})
 
-def newsletter_view(request):
-    if request.method == 'POST':
-        form = NewsLetterForm(request.POST)
-        if form.is_valid():
-            form.save()
-            HttpResponseRedirect('/')
-    else:
-        return HttpResponseRedirect('/')
+# def newsletter_view(request):
+#     if request.method == 'POST':
+#         form = NewsLetterForm(request.POST)
+#         if form.is_valid():
+#             form.save()
+#             HttpResponseRedirect('/')
+#     else:
+#         return HttpResponseRedirect('/')

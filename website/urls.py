@@ -11,6 +11,6 @@ urlpatterns = [
     path('about/', about_view, name= 'about'),
     path('contact/', contact_view, name= 'contact'),
     # path('blog/', blog_view),
-    path('test', test_view, name='test')
-    path('/newsletter', newsletter_views, name='newsletter')
+    # path('test', test_view, name='test'),
+    # path('/newsletter', newsletter_views, name='newsletter')
 ]

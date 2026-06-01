@@ -4,13 +4,13 @@ from blog.models import Category
 
 register = template.Library()
 
-@register.simple_tag
-def function(name='totalposts'):
+@register.simple_tag(name='totalposts')
+def function():
     posts = Post.objects.filter(status=1).count
     return posts
 
-@register.simple_tag
-def function(name='posts'):
+@register.simple_tag(name='posts')
+def function():
     posts = Post.objects.filter(status=1)
     return posts
 
